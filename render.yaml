@@ -15,10 +15,9 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: CLIENT_URL
-        value: https://your-vercel-domain.vercel.app # Update this in Render Dashboard after Vercel deployment
+        value: https://your-vercel-domain.vercel.app
 
 databases:
   - name: riseher-db
     databaseName: riseher
-    user: postgres
     plan: free
